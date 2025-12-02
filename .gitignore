@@ -1,0 +1,48 @@
+# --- System ---
+.DS_Store
+Thumbs.db
+
+# --- Python environment ---
+venv/
+env/
+.venv/
+
+# --- Python cache ---
+__pycache__/
+*.py[cod]
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Logs ---
+*.log
+
+# --- Build artifacts ---
+build/
+dist/
+*.egg-info/
+
+# --- IDE files ---
+.vscode/
+.idea/
+
+# --- Environment variables ---
+.env
+.env.*
+
+# --- Node packages ---
+node_modules/
+
+# --- Data files ---
+data/
+*.csv
+*.db
+*.sqlite
+
+# --- Models ---
+models/
+checkpoints/
+
+# --- Docker ---
+*.pid
+*.tar
