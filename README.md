@@ -180,18 +180,3 @@ DOCS_PATH=./data/docs
 * “What does the contract say about termination?”
 * “Extract key points from all uploaded documents.”
 
----
-
-## 🤝 Contributing
-
-Pull requests are welcome!
-If you’d like to add features (agents, multi-models, UI improvements), feel free to open an issue.
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License.
-
-Just tell me!
-
